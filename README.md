@@ -1,0 +1,3 @@
+GOOGLE_CLIENT_ID=192402769966-476rrf7pt0h8vfjsptt08mb2e0cvotrr.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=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
+CALLBACK_URL=http://localhost:3000/auth/google/callback
